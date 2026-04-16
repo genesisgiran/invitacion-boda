@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Carlos & Génesis — 06.06.26</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --white: #FAFAF7;
+            --green: #7A9E87;
+            --green-dark: #4E7360;
+            --ink: #2C3830;
+            --gold: #B59B6D;
+            --serif: 'Playfair Display', serif;
+            --sans: 'Montserrat', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--white); color: var(--ink); font-family: var(--sans); overflow-x: hidden; line-height: 1.6; }
+
+        /* Hero con tu video de Cloudinary */
+        #hero {
+            position: relative;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        .video-background {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            transform: translate(-50%, -50%);
+            z-index: -1;
+            object-fit: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.4); /* Capa para resaltar el texto sobre el video */
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+
+        .hero-names { font-family: var(--serif); font-size: 3.5rem; font-style: italic; margin-bottom: 10px; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .hero-date { letter-spacing: 5px; text-transform: uppercase; font-size: 0.9rem; border-top: 1px solid white; border-bottom: 1px solid white; padding: 10px 0; display: inline-block; }
+
+        section { padding: 60px 20px; text-align: center; }
+        .section-title { font-family: var(--serif); font-size: 2.2rem; font-style: italic; margin-bottom: 20px; color: var(--green-dark); }
+        .divider { width: 50px; height: 2px; background: var(--gold); margin: 20px auto; }
+
+        .media-container { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; }
+        .media-container img { width: 100%; height: 400px; object-fit: cover; border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+
+        #countdown-section { background: var(--ink); color: white; }
+        .countdown-grid { display: flex; justify-content: center; gap: 15px; margin-top: 30px; }
+        .countdown-item span { display: block; font-family: var(--serif); font-size: 2rem; color: var(--green); }
+        .countdown-label { font-size: 0.7rem; text-transform: uppercase; }
+
+        .info-card { border: 1px solid #e0e0e0; padding: 35px 20px; max-width: 450px; margin: 20px auto; background: white; border-radius: 8px; }
+        .icon { font-size: 1.8rem; margin-bottom: 15px; display: block; }
+
+        .btn { display: inline-block; margin-top: 20px; padding: 14px 30px; background: var(--green-dark); color: white; text-decoration: none; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 2px; font-weight: 500; }
+
+        #rsvp { background: #f4f4f2; }
+        footer { padding: 40px; text-align: center; font-size: 0.8rem; color: #aaa; letter-spacing: 2px; }
+
+        @media (max-width: 600px) {
+            .media-container { grid-template-columns: 1fr; }
+            .hero-names { font-size: 2.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <video autoplay muted loop playsinline webkit-playsinline class="video-background">
+            <source src="https://res.cloudinary.com/dhucykfyg/video/upload/v1776360000/20260217_104625_online-video-cutter.com_bzkowr.mp4" type="video/mp4">
+            Tu navegador no soporta videos.
+        </video>
+        
+        <div class="hero-content" data-aos="zoom-in">
+            <p style="letter-spacing: 4px; margin-bottom: 20px; font-size: 0.8rem;">LOS INVITAMOS A CELEBRAR</p>
+            <h1 class="hero-names">Carlos & Génesis</h1>
+            <p class="hero-date">06 · JUNIO · 2026</p>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2 class="section-title" data-aos="fade-up">Un amor que crece</h2>
+        <div class="divider"></div>
+        <div class="media-container">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczN-THHWa1_2O-Oy9Vj31oeLxtL-A2KVzFR1CTM9HZywtAFvTHsgMXd0Ix44IfyzidH8CVys9l9uonhqv58iCi6rPMVDNG3HgcskHLjTgFRyhjLQqY4a=w2400" alt="Nuestra Foto 1" data-aos="fade-right">
+            <img src="https://lh3.googleusercontent.com/pw/AP1GczOcZBGiiSjD5ybCZyxXBvWvt56zOHPpHNXjFTaZwsqlBhAfVUkHRu-RnLMkw07Fx9kCaGMB7rWKfRRbC2Wt-Rh2qOt7MC4zhcHUUUHMDtG1N24Rc0Cm=w2400" alt="Nuestra Foto 2" data-aos="fade-left">
+        </div>
+    </section>
+
+    <section id="countdown-section">
+        <p data-aos="fade-up" style="letter-spacing: 2px;">FALTAN...</p>
+        <div class="countdown-grid" id="countdown" data-aos="fade-up">
+            <div class="countdown-item"><span id="days">00</span><div class="countdown-label">Días</div></div>
+            <div class="countdown-item"><span id="hours">00</span><div class="countdown-label">Horas</div></div>
+            <div class="countdown-item"><span id="mins">00</span><div class="countdown-label">Min</div></div>
+            <div class="countdown-item"><span id="secs">00</span><div class="countdown-label">Seg</div></div>
+        </div>
+    </section>
+
+    <section id="details">
+        <h2 class="section-title" data-aos="fade-up">Ceremonia y Recepción</h2>
+        <div class="info-card" data-aos="fade-up">
+            <span class="icon">📍</span>
+            <p><strong>San Diego, Las Morochas</strong></p>
+            <p>Carabobo, Venezuela</p>
+            <div class="divider"></div>
+            <a href="https://share.google/IIAS8cXY9eOn8VgZg" target="_blank" class="btn">Ver Mapa</a>
+        </div>
+    </section>
+
+    <section id="dresscode">
+        <h2 class="section-title" data-aos="fade-up">Código de Vestimenta</h2>
+        <div class="info-card" data-aos="fade-up">
+            <span class="icon">👗</span>
+            <p><strong>FORMAL</strong></p>
+            <p>Nuestra celebración contará con piscina, así que si lo deseas, puedes traer tu traje de baño para disfrutar.</p>
+        </div>
+    </section>
+
+    <section id="gifts">
+        <h2 class="section-title" data-aos="fade-up">Regalos</h2>
+        <div class="info-card" data-aos="fade-up" style="border: 1px dashed var(--gold);">
+            <span class="icon">🎁</span>
+            <p>Tu presencia ya es un regalo para nosotros, pero si algo deseas obsequiar en efectivo, lo sabremos apreciar.</p>
+        </div>
+    </section>
+
+    <section id="rsvp">
+        <h2 class="section-title" data-aos="fade-up">¿Nos acompañas?</h2>
+        <p data-aos="fade-up">Por favor, confirma tu asistencia para esperarte con alegría.</p>
+        <a href="https://wa.me/584244337833" class="btn" style="background: #25D366;" target="_blank">Confirmar por WhatsApp</a>
+    </section>
+
+    <footer>
+        <p>C & G | 06.06.2026</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+        const countdown = () => {
+            const countDate = new Date('June 06, 2026 16:00:00').getTime();
+            const now = new Date().getTime();
+            const gap = countDate - now;
+            const second = 1000, minute = second * 60, hour = minute * 60, day = hour * 24;
+            if (gap > 0) {
+                document.getElementById('days').innerText = Math.floor(gap / day);
+                document.getElementById('hours').innerText = Math.floor((gap % day) / hour);
+                document.getElementById('mins').innerText = Math.floor((gap % hour) / minute);
+                document.getElementById('secs').innerText = Math.floor((gap % minute) / second);
+            }
+        };
+        setInterval(countdown, 1000);
+        countdown();
+    </script>
+</body>
+</html>
